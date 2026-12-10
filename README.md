@@ -1,52 +1,53 @@
-# Hi there, I'm Deepika Suravarapu 👋
+# Deepika Suravarapu
 
-🎓 **Aspiring Developer | Tech Enthusiast | Lifelong Learner**
+**Electronics and Communication Engineering Undergraduate | SASTRA Deemed to be University (2024–2028)**
 
-Welcome to my GitHub profile! I'm passionate about technology, coding, and continuous learning. I enjoy exploring new programming concepts and building projects that help me grow as a developer.
+I am interested in developing intelligent engineering systems at the intersection of electronics, embedded software, autonomous systems and hardware design. My projects involve circuit development, PCB design, microcontroller programming and simulation-based experimentation.
 
-## 🌱 Currently Learning
+## Research Interests
 
-* Programming and Software Development
-* Web Development Technologies
-* Data Structures and Algorithms
-* Modern Development Tools and Frameworks
+- Autonomous systems, robotics and multi-agent coordination
+- Resilient and fault-tolerant systems
+- Embedded systems and hardware–software integration
+- Digital signal processing and intelligent automation
+- Multilayer PCB design and electronic systems
 
-## 👀 Areas of Interest
+## Selected Engineering Projects
 
-* 💻 Software Development
-* 🌐 Web Development
-* 🚀 Open Source Contributions
-* 🤖 Emerging Technologies
-* 🏆 Coding Challenges and Hackathons
+| Project | Technical focus |
+| --- | --- |
+| SwarmSim AI — ongoing | Multi-drone simulation using PX4 SITL, Gazebo, MAVSDK and Python; exploring resilient swarm coordination |
+| [LED Chaser PCB](https://github.com/Deepika272006/LED-CHASER-PCB-DESIGN) | NE555, CD4017, single-layer through-hole PCB design and fabrication |
+| USB Type-C Power Path and Audio PCB | Four-layer PCB design, power protection, USB-C detection and audio switching |
+| STM32 Memory Game | Embedded C, LCD and matrix keypad interfacing, timed game logic and buzzer feedback |
+| Touch Alarm PCB | NE555-based alarm, SMD circuit design, single-layer and multilayer PCB layouts |
 
-## 💞️ Looking to Collaborate On
+Additional project documentation is being prepared for publication.
 
-* Beginner-friendly Open Source Projects
-* Web Development Applications
-* Innovative Tech Projects
-* Coding Competitions and Hackathons
+## Technical Skills
 
-## 📫 Connect With Me
+| Area | Technologies |
+| --- | --- |
+| Programming | C, C++, Embedded C, Python |
+| Embedded platforms | STM32, ESP32, Arduino |
+| Electronics and PCB design | KiCad, Cadence Allegro, circuit design, SMT and THT |
+| Simulation and analysis | PX4 SITL, Gazebo, MATLAB, ModelSim |
+| Development tools | STM32CubeIDE, Git, GitHub, Linux, WSL2 |
 
-* GitHub: https://github.com/Deepika272006
-* LinkedIn: https://www.linkedin.com/in/deepika-suravarapu-290b73347/
-* Email: [deepikasuravarapu06@gmail.com](mailto:deepikasuravarapu06@gmail.com)
+## Experience
 
-## ✨ Fun Fact
+**Indian Space Lab — Intern**  
+February–March 2026
 
-I love exploring new technologies and transforming creative ideas into real-world solutions through code!
+Project-oriented learning in space technology, electronics and practical engineering applications.
 
----
+## Certifications
 
-## 🛠️ Tech Stack
+- CMOS Digital VLSI Design — NPTEL, January–March 2026
+- Electrify: Sensors, ML & Real World Application — RCS, SASTRA, February 2025
 
-* Programming Languages: C, C++, Python, Java
-* Web Technologies: HTML, CSS, JavaScript
-* Tools: Git, GitHub, VS Code
-* Learning: React, Node.js, Open Source Development
+## Contact
 
-### 💡 Motto
-
-*"Keep learning, keep building, and keep growing."*
-
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+- [LinkedIn](https://www.linkedin.com/in/deepika-suravarapu-290b73347/)
+- [GitHub](https://github.com/Deepika272006)
+- [Email](mailto:deepikasuravarapu06@gmail.com)
